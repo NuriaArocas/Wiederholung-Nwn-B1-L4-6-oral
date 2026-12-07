@@ -1,0 +1,10 @@
+WORTRAD – BLAU GEGEN ROT
+
+Öffne index.html per Doppelklick in einem modernen Browser. Keine Installation und kein Server nötig.
+
+Die Teams antworten laut auf Deutsch. Die Lehrkraft bewertet jede Antwort mit Richtig, Falsch oder Weiter. Es gibt kein Mikrofon, kein Eingabefeld und keine automatische Korrektur.
+
+Das Spiel funktioniert offline. Bei Internetverbindung werden die Schriftarten Fredoka und Nunito von Google Fonts geladen, sonst erscheint eine Systemschrift.
+
+Wörter bearbeiten: words.js (Listen BLAU und ROT).
+Der Wortschatz ist thematisch und nicht mit der offiziellen Wortliste des Buchs abgeglichen.

@@ -1,0 +1,17 @@
+WORTRAD – BLAU CONTRA ROT
+
+1. Descomprime el ZIP completo.
+2. Abre index.html con doble clic en un navegador moderno.
+
+No hace falta instalar nada, iniciar un servidor ni permitir el uso del micrófono. El juego funciona sin conexión. Las fuentes Fredoka y Nunito se cargan desde Google Fonts si hay internet; sin conexión se utiliza una fuente del sistema.
+
+CÓMO JUGAR
+- El alumnado responde en voz alta en alemán.
+- El profesor escucha y decide: Richtig, Falsch o Weiter.
+- No hay campo para escribir respuestas, reconocimiento de voz ni corrección automática.
+- Con Richtig, el equipo conserva el turno. Con Falsch o Weiter, juega el otro equipo.
+- El tiempo se puede ajustar entre 30 y 300 segundos por equipo.
+
+Mantén todos los archivos en sus carpetas. Para cambiar el vocabulario, edita las listas BLAU y ROT en words.js.
+
+El vocabulario es temático y no se ha contrastado con la lista oficial del libro.
